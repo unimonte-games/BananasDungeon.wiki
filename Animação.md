@@ -1,0 +1,5 @@
+## **Personagens principais**
+
+## **Inimigos**
+
+## **Cutscenes**
