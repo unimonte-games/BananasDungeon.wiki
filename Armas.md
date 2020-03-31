@@ -1,1 +1,1 @@
-Arte/Modelo, descrição básica, animações e/ou ataques
+Em ordem: arte/modelo, descrição básica, animações e/ou ataques
