@@ -1,0 +1,1 @@
+Falar sobre a premissa do jogo
