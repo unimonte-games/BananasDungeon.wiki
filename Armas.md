@@ -1,0 +1,1 @@
+Arte/Modelo, descrição básica, animações e/ou ataques
