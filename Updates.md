@@ -1,8 +1,8 @@
-**27.02**
+**27.02** Início do projeto
 
-**05.03**
+**05.03** Ideias iniciais com escolha de tema e gênero: medieval fantasioso, dungeon crawler roguelite. Quatro personagens diferentes, armas diferentes para qualquer personagem
 
-**12.03**
+**12.03** Divisão de cargos, GDD inicial, roteiro definido, dois personagens inicializados
 
 **19.03**
 
