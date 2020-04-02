@@ -6,7 +6,7 @@
 
 **19.03 |** Concepts de dois personagens, contextualização de um novo personagem, duas armas modeladas, protótipo de criação de nível aleatório
 
-**26.03 |**
+**26.03 |** Todas as armas base modeladas com 3 com todos os seus upgrades, model sheets de dois personagens, primeiro desenho do terceiro personagem, iniciada primeira música, definido core gameplay
 
 **02.04 |**
 
