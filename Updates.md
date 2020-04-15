@@ -6,12 +6,14 @@
 
 **19.03 |** Concepts de dois personagens, contextualização de um novo personagem, 2 armas modeladas, protótipo de criação de nível aleatório
 
-**26.03 |** Todas as armas base modeladas com 3 com todos os seus upgrades, Model Sheets de 2 personagens, primeiro desenho do terceiro personagem, iniciada primeira música, definido core gameplay
+**26.03 |** Todas as armas base modeladas com 3 com todos os seus upgrades, iniciada primeira música, definido core gameplay, mudança de gênero para hack 'n slash
 
-**02.04 |**
-
+**02.04 |** Machado, lança, e cajado com seus upgrades, model sheets de 2 personagens, primeiro desenho do terceiro personagem, efeitos sonoros separados
 
 **09.04 |**
+
+
+**15.04 |**
 
 
 **04.06 |** Entrega 
