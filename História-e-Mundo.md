@@ -1,4 +1,4 @@
-## **Resumo da História**
+## **História**
 
 Uma dungeon de um lugar cruel e terrível, feita pelo deus da lei
 e da ordem para manter a escória da sociedade presa para que
