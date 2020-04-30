@@ -13,10 +13,13 @@
 **09.04 |**
 
 
-**15.04 |**
+**16.04 |** Todos os efeitos sonoros feitos, 
 
 
-**23.04 |**
+**23.04 |** Música de Gameplay, primeiro inimigo modelado, personagens modelados, personagem masculino com retopologia, desenhos de níveis, primeiro exemplo de level design
+
+
+**30.04 |** Música de Menu, personagem masculino finalizado com retopologia e rig, personagem feminino com retopologia, primeiro inimigo com rig, 
 
 
 **04.06 |** Entrega 
