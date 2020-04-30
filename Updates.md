@@ -10,16 +10,16 @@
 
 **02.04 |** Machado, lança, e cajado com seus upgrades, model sheets de 2 personagens, primeiro desenho do terceiro personagem, efeitos sonoros separados
 
-**09.04 |**
+**09.04 |** Primeiros efeitos sonoros mixados, início de corpos base, 
 
 
-**16.04 |** Todos os efeitos sonoros feitos, 
+**16.04 |** Todos os efeitos sonoros feitos, primeiro concept de inimigo, corpos base de personagem,
 
 
 **23.04 |** Música de Gameplay, primeiro inimigo modelado, personagens modelados, personagem masculino com retopologia, desenhos de níveis, primeiro exemplo de level design
 
 
-**30.04 |** Música de Menu, personagem masculino finalizado com retopologia e rig, personagem feminino com retopologia, primeiro inimigo com rig, 
+**30.04 |** Música de Menu, personagem masculino finalizado com retopologia e rig, personagem feminino com retopologia, primeiro inimigo com rig,
 
 
 **04.06 |** Entrega 
