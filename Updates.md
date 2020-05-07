@@ -22,4 +22,6 @@
 **30.04 |** Música de Menu, personagem masculino finalizado com retopologia e rig, personagem feminino com retopologia, primeiro inimigo com rig,
 
 
-**04.06 |** Entrega 
+**07.06 |** Entrega 
+
+**15.06 |** Apresentação
