@@ -1,0 +1,1 @@
+Sobre as traps, os itens que quebram, botões e portas.
