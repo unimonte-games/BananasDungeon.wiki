@@ -50,7 +50,7 @@ Com sua pequena lâmina e seu alcance maior, você corre menos risco de estar pe
 
 <img src="https://github.com/unimonte-games/BananasDungeon/blob/master/Github%20Wiki/Armas/alabarda_3.png" width="400" height="400">
 
-x
+
 
 <img src="https://github.com/unimonte-games/BananasDungeon/blob/master/Github%20Wiki/Armas/alabarda_4.png" width="400" height="400">
 
