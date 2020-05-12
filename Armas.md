@@ -14,23 +14,25 @@ Alguns dizem que com o tempo, a lâmina dessa espada se tornou uma com o sangue.
 
 <img src="https://github.com/unimonte-games/BananasDungeon/blob/master/Github%20Wiki/Armas/espada_3.png" width="400" height="400">
 
-x
+Companheira de várias batalhas, essa espada é sinônimo de inimigos mortos.
 
 <img src="https://github.com/unimonte-games/BananasDungeon/blob/master/Github%20Wiki/Armas/espada_4.png" width="400" height="400">
+
+Você sente que, com essa arma em mãos, nenhum inimigo sairá ileso.
 
 ### Machado
 
 <img src="https://github.com/unimonte-games/BananasDungeon/blob/master/Github%20Wiki/Armas/machado_1.png" width="400" height="400">
 
-x
+Esse velho machado de lenha serve para sua defesa.
 
 <img src="https://github.com/unimonte-games/BananasDungeon/blob/master/Github%20Wiki/Armas/machado_2.png" width="400" height="400">
 
-x
+Mais pesado e mais letal, sua lâmina pode causar um estrago.
 
 <img src="https://github.com/unimonte-games/BananasDungeon/blob/master/Github%20Wiki/Armas/machado_3.png" width="400" height="400">
 
-x
+Agora sim isso é uma arma. Pesada, e com duas lâminas, ela pode machucar seriamente quem entrar em seu caminho.
 
 <img src="https://github.com/unimonte-games/BananasDungeon/blob/master/Github%20Wiki/Armas/machado_4.png" width="400" height="400">
 
@@ -40,11 +42,11 @@ x
 
 <img src="https://github.com/unimonte-games/BananasDungeon/blob/master/Github%20Wiki/Armas/alabarda_1.png" width="400" height="400">
 
-x
+Essa arma foi abandonada por um guarda, mas parece ser o suficiente para se defender, por enquanto.
 
 <img src="https://github.com/unimonte-games/BananasDungeon/blob/master/Github%20Wiki/Armas/alabarda_2.png" width="400" height="400">
 
-x
+Com sua pequena lâmina e seu alcance maior, você corre menos risco de estar perto de ataques.
 
 <img src="https://github.com/unimonte-games/BananasDungeon/blob/master/Github%20Wiki/Armas/alabarda_3.png" width="400" height="400">
 
@@ -75,7 +77,7 @@ x
 
 <img src="https://github.com/unimonte-games/BananasDungeon/blob/master/Github%20Wiki/Armas/arco_1.png" width="400" height="400">
 
-x
+Largado no chão ao lado de um esqueleto e está prestes a quebrar, esse arco te dá a vantagem de longa distância. 
 
 <img src="https://github.com/unimonte-games/BananasDungeon/blob/master/Github%20Wiki/Armas/arco_2.png" width="400" height="400">
 
