@@ -1,0 +1,1 @@
+> Animações, falando de como foram feitas, e como foram escolhidas no mixamo
