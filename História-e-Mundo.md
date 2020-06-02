@@ -16,7 +16,7 @@ que entre nesta terrível masmorra é dado como morto de
 imediato e seus registros são apagados da história, ou assim é
 falado.
 
-[image prisao]
+<img src="https://github.com/unimonte-games/BananasDungeon/blob/master/Github%20Wiki/Prisao.png" width="960" height="540">
 
 ## **A prisão**
 
@@ -24,4 +24,4 @@ Ninguém nunca conseguiu sair dessa prisão com vida. Não se ouve nada sobre os
 
 Você teve sorte de encontrar uma brecha, uma única tentativa de pelo menos sair da sua cela. E claro, com nenhuma ideia de como fugir de lá, e se é possível. Não sabe nem o que pode atacá-lo.
 
-[image prisao 2]
+<img src="https://github.com/unimonte-games/BananasDungeon/blob/master/Github%20Wiki/Prisao_2.png" width="960" height="540">
