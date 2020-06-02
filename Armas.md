@@ -8,6 +8,8 @@ Em ordem: arte/modelo, descrição básica, animações e/ou ataques
 
 "Alguns dizem que a lâmina dessa espada se tornou uma com o sangue."
 
+[gif do nível 5]
+
 ### Machado
 
 <img src="https://github.com/unimonte-games/BananasDungeon/blob/master/Github%20Wiki/Machado.png" width="960" height="540">
