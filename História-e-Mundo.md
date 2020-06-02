@@ -16,4 +16,12 @@ que entre nesta terrível masmorra é dado como morto de
 imediato e seus registros são apagados da história, ou assim é
 falado.
 
+[image prisao]
+
 ## **A prisão**
+
+Ninguém nunca conseguiu sair dessa prisão com vida. Não se ouve nada sobre os prisioneiros, até mesmo sobre os guardas. Ninguém tem certeza absoluta do que habita lá, apenas rumores e velhos ossos espalhados.
+
+Você teve sorte de encontrar uma brecha, uma única tentativa de pelo menos sair da sua cela. E claro, com nenhuma ideia de como fugir de lá, e se é possível. Não sabe nem o que pode atacá-lo.
+
+[image prisao 2]
