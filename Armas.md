@@ -42,4 +42,4 @@ Dentro do jogo, existem dois tipos de ataque: leve, e pesado. O ataque leve é n
 
 <img src="https://github.com/unimonte-games/BananasDungeon/blob/master/Github%20Wiki/Cajado.png" wwidth="768" height="432">
 
-É raro se deparar com armas mágicas, e esse cajado é quase que um tesouro nessa prisão.
+"É raro se deparar com armas mágicas, e esse cajado é quase que um tesouro nessa prisão."
