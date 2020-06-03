@@ -2,9 +2,9 @@
 
 O jogador tem acesso às armas por meio da loja. No início, ele pode escolher sua arma inicial, e ao longo do jogo, coletando sangue e pergaminhos, ele pode comprar armas diferentes, ou subir o nível de sua arma atual.
 
-Cada arma tem alcance diferente, e são divididas em três categorias: curto, médio, e longo alcance. Cada uma delas tem dano, animações e efeitos diferentes.
+Cada arma tem alcance diferente, e são divididas em três categorias: **curto**, **médio**, e **longo** alcance. Cada uma delas tem dano, animações e efeitos diferentes.
 
-Dentro do jogo, existem dois tipos de ataque: leve, e pesado. O ataque leve é no botão (X), o pesado, no botão (X).
+Dentro do jogo, existem dois tipos de ataque: leve, e pesado. O ataque leve é no botão **A**, o pesado, no botão **X**.
 
 ### Espada
 
