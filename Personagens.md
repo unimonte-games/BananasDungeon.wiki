@@ -8,7 +8,7 @@ Escravizado enquanto estava em uma vila de passagem, foi erroneamente acusado de
 
 [image concepts]
 
-<img src="https://github.com/unimonte-games/BananasDungeon/blob/master/Github%20Wiki/Amazona.png" width="960" height="540">
+<img src="https://github.com/unimonte-games/BananasDungeon/blob/master/Github%20Wiki/Amazona.png" width="768" height="432">
 
 Acusada de matar um homem que nunca nem ouviu falar na vida, foi presa sem poder contestar o crime.
 
