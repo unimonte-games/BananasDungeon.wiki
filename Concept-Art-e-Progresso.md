@@ -26,6 +26,16 @@
 
 #  Level Design
 
+<img src="https://github.com/unimonte-games/BananasDungeon/blob/master/Github%20Wiki/1.jpg" width="1033" height="694">
+
+<img src="https://github.com/unimonte-games/BananasDungeon/blob/master/Github%20Wiki/2.jpg" width="1033" height="694">
+
+<img src="https://github.com/unimonte-games/BananasDungeon/blob/master/Github%20Wiki/3.jpg" width="1033" height="694">
+
+<img src="https://github.com/unimonte-games/BananasDungeon/blob/master/Github%20Wiki/4.jpg" width="1033" height="694">
+
+<img src="https://github.com/unimonte-games/BananasDungeon/blob/master/Github%20Wiki/5.jpg" width="1033" height="694">
+
 <img src="https://github.com/unimonte-games/BananasDungeon/blob/master/Github%20Wiki/ideias_ld.jpg" width="768" height="580">
 
 <img src="https://github.com/unimonte-games/BananasDungeon/blob/master/Github%20Wiki/ld%20concept.png">
