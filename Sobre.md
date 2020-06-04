@@ -1,10 +1,9 @@
-Jogo hack 'n slash com 4 personagens diferentes, cada um 2 habilidades próprias, e escolha entre 6 armas.
+Jogo hack 'n slash de exploração de dungeon, com armas e jogadores diferentes.
 
-###   Implementar
+### Controles
 
-* Sistema de nível de armas (armas começam no "Nível 1" e vai até o "Nível 5")
+* Movimentação - Analógico esquerdo
 
-* Loja para compra de itens e armas (Vendedor como ilustração, sem modelo 3D por enquanto)
+* Ataque Leve - **A**
 
-* Habilidades dos personagens
-
+* Ataque pesado - **X**
