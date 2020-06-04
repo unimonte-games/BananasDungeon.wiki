@@ -9,8 +9,9 @@
 <img src="https://github.com/unimonte-games/BananasDungeon/blob/master/Github%20Wiki/Amazona%20Concept%20Art.jpg" width="768" height="432">
 
 
-<img src="https://github.com/unimonte-games/BananasDungeon/blob/master/Github%20Wiki/Amazona%20Concept%20Art.jpg" width="768" height="432">
+<img src="https://github.com/unimonte-games/BananasDungeon/blob/master/Github%20Wiki/progresso%201%20a.png" width="768" height="432">
 
+<img src="https://github.com/unimonte-games/BananasDungeon/blob/master/Github%20Wiki/progresso%202%20a.png" width="768" height="432">
 
 #  Inimigos
 
