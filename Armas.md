@@ -14,6 +14,8 @@ Dentro do jogo, existem dois tipos de ataque: leve, e pesado. O ataque leve é n
 
 [gif do nível 5]
 
+Dano - **XX**
+
 ### Machado
 
 <img src="https://github.com/unimonte-games/BananasDungeon/blob/master/Github%20Wiki/Machado.png" width="768" height="432">
