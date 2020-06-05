@@ -1,3 +1,7 @@
+[explicação de scrum e sprint de 1 semana]
+
+***
+
 **27.02 |** Início do projeto
 
 **05.03 |** Ideias iniciais com escolha de tema e gênero: medieval fantasioso, dungeon crawler roguelite, quatro personagens diferentes, armas diferentes para qualquer personagem
