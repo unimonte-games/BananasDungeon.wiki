@@ -1,15 +1,17 @@
-> Sobre as traps, os itens que quebram, alavanca e portas.
-
 ## As salas
 
 Os níveis são as salas, que podem ser conectadas em qualquer ordem, randomizadas dentro do jogo. As portas precisam ser abertas por alavancas, sinalizadas por cores iguais em sua porta correspondente.
 
-[fazer imagem com alavanca e porta]
+<img src="https://github.com/unimonte-games/BananasDungeon/blob/master/Github%20Wiki/alavanca%20portas.PNG">
 
 ## As armadilhas
 
-[imagem armadilha]
+
+
+<img src="https://github.com/unimonte-games/BananasDungeon/blob/master/Github%20Wiki/espinhos.PNG">
 
 ## Baús, sangue, e pergaminhos
 
-[ilustrar baú com sangue e pergaminho drop]
+
+
+<img src="https://github.com/unimonte-games/BananasDungeon/blob/master/Github%20Wiki/bau%20pergaminhos.PNG">
