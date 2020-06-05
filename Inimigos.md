@@ -1,4 +1,4 @@
-Em ordem: arte/modelo, sobre, animações, concept art
+Esses inimigos são encontrados pela prisão, e perseguem logo ao ver o jogador.
 
 <img src="https://github.com/unimonte-games/BananasDungeon/blob/master/Github%20Wiki/Aranha.png" width="768" height="432">
 
