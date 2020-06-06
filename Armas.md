@@ -4,7 +4,9 @@ O jogador tem acesso às armas por meio da loja. No início, ele pode escolher s
 
 Cada arma tem alcance diferente, e são divididas em três categorias: **curto**, **médio**, e **longo** alcance. Cada uma delas tem dano, animações e efeitos diferentes.
 
-Dentro do jogo, existem dois tipos de ataque: leve, e pesado. O ataque leve é o valor do dano base, e o ataque pesado é multiplicado por **1.5** do dano base. O ataque leve é no botão **A**, o pesado, no botão **X**.
+Dentro do jogo, existem dois tipos de ataque: leve, e pesado. O ataque leve é o valor do dano base, e o ataque pesado é multiplicado por **1.5** do dano base. Por fim, cada arma vai de nível 1 a nível 5
+
+O ataque leve é no botão **A**, e o pesado no botão **X**.
 
 ### Espada
 
