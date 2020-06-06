@@ -1,5 +1,7 @@
 #  Personagens
 
+<img src="https://github.com/unimonte-games/BananasDungeon/blob/master/Github%20Wiki/Oliver%20Concept%20Art.jpg" width="768" height="543">
+
 <img src="https://github.com/unimonte-games/BananasDungeon/blob/master/Github%20Wiki/Progresso%201%20o.jpg" width="768" height="432">
 
 <img src="https://github.com/unimonte-games/BananasDungeon/blob/master/Github%20Wiki/Progresso%202%20o.jpg" width="768" height="432">
