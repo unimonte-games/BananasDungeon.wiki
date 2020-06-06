@@ -1,4 +1,4 @@
-[explicação de scrum e sprint de 1 semana]
+O projeto, com início em 27 de fevereiro de 2020, tem como objetivo entregar um jogo para console, com entrega em 8 de junho. Com metodologia rápida Scrum, os sprints tinham duração de uma semana, indo de quinta a quinta.
 
 ***
 
@@ -24,13 +24,13 @@
 
 **07.05 |** Todas as armas com textura, primeiro nível conceitualizado, animação de andar da aranha, primeiras animações de personagens adicionais
 
-**14.05 |** Primeiro personagem com textura, textura para os dois personagens, animações restantes da aranha
+**14.05 |** Primeiro personagem com textura, textura para os dois personagens, animações restantes da aranha, montagem de níveis
 
-**21.05 |** Segundo personagem finalizado, segundo inimigo conceitualizado, elementos de HUD, tela de fundo de menu, arte de loja
+**21.05 |** Segundo personagem finalizado, segundo inimigo conceitualizado, elementos de HUD, tela de fundo de menu, arte de loja, edição e decoração de níveis
 
-**28.05 |** Efeitos especiais das armas, 
+**28.05 |** Efeitos especiais das armas, finalização de níveis, modelagem e animações do segundo inimigo, elementos de HUD e Menu
 
-**04.06 |**
+**04.06 |** Implementação de sistemas de loja, armas, e inimigos, refinamento e inclusão de partículas adicionais, implementação de áudio
 
 **08.06 |** Entrega 
 
